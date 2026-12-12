@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forsaken Linux — The Stable Isoless Distribution Beyond Time</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #3fb950;
+      --accent-hover: #2ea043;
+      --blue: #58a6ff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 4rem 1.5rem 3rem;
+      border-bottom: 1px solid var(--border);
+      background: radial-gradient(circle at top, #16241c 0%, var(--bg) 70%);
+    }
+    header h1 { font-size: 2.6rem; margin-bottom: 0.5rem; }
+    header p { color: var(--muted); max-width: 680px; margin: 0 auto 1.75rem; font-size: 1.1rem; }
+    .badge {
+      display: inline-block;
+      background: rgba(63, 185, 80, 0.15);
+      color: var(--accent);
+      border: 1px solid rgba(63, 185, 80, 0.4);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; }
+    .btn {
+      display: inline-block;
+      padding: 0.7rem 1.3rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: 0.15s ease;
+    }
+    .btn-primary { background: var(--accent); color: #0d1117; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+    .btn-secondary:hover { border-color: var(--blue); color: var(--blue); }
+    main { max-width: 1000px; margin: 0 auto; padding: 2.5rem 1.5rem; }
+    h2 { font-size: 1.5rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2.5rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.4rem;
+    }
+    .card h3 { margin-bottom: 0.5rem; color: var(--blue); }
+    .card p, .card li { color: var(--muted); font-size: 0.95rem; }
+    .card ul { padding-left: 1.2rem; margin-top: 0.5rem; }
+    .card a { color: var(--blue); text-decoration: none; }
+    .card a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--blue); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span class="badge">Current Stable: Forsaken Linux 4 "Midori"</span>
+    <h1>Forsaken Linux</h1>
+    <p>The Stable, ISO-less Distribution Beyond Time — transforming Arch Linux into a snapshot-pinned point release, paired with an Alpine &amp; ELKS multi-architecture Lite edition.</p>
+    <div class="btn-group">
+      <a class="btn btn-primary" href="https://github.com">Standard Handbook (v4)</a>
+      <a class="btn btn-secondary" href="https://github.com">Lite Handbook (v4)</a>
+      <a class="btn btn-secondary" href="https://github.com">GitHub Repository</a>
+    </div>
+  </header>
+
+  <main>
+    <h2>Current Stable — Forsaken Linux 4 (Midori)</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Forsaken Linux 4 (Standard)</h3>
+        <p>Released November 26, 2026 — Pinned Arch Linux Archive snapshot following our strict "when it's ready" stability philosophy.</p>
+        <ul>
+          <li><strong>Kernel:</strong> Linux 7.3.6 (Standard kernel)</li>
+          <li><strong>Desktops:</strong> GNOME 51, KDE Plasma 6.8 (Wayland-only), XFCE, Hyprland, and more</li>
+          <li><strong>Features:</strong> Custom system branding and integrated GNOME 0.1–1.0 startup &amp; shutdown sounds</li>
+          <li><strong>Architecture:</strong> x86_64</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Forsaken Linux Lite 4</h3>
+        <p>Released December 5, 2026 — Built on Alpine Linux 3.25 (and ELKS for 16-bit) for older hardware, SBCs, and multi-arch systems.</p>
+        <ul>
+          <li><strong>Kernel:</strong> Linux 7.3 (6.18 on Raspberry Pi)</li>
+          <li><strong>Software Stack:</strong> GNOME 51, KDE Plasma 6.8, COSMIC 1.12, PostgreSQL 19, GRUB 2.16</li>
+          <li><strong>System:</strong> OpenRC, musl libc, APK package manager</li>
+          <li><strong>Architectures:</strong> x86_64, i686, aarch64, armv7, armhf, riscv64, ppc64le, s390x, loongarch64, 16-bit</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Editions &amp; Resources</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Standard Edition</h3>
+        <p>No ISO needed — deploy directly using our step-by-step handbook or test in a virtual machine.</p>
+        <ul>
+          <li><a href="https://github.com/syslacklinux/Forsaken-Linux">Main GitHub Repository</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Lite &amp; 16-Bit Edition</h3>
+        <p>Fast, low-RAM footprint designed for legacy PCs, servers, embedded boards, and 16-bit hardware.</p>
+        <ul>
+          <li><a href="https://github.com/syslacklinux/Forsaken-Linux-Lite">Lite GitHub Repository</a></li>
+          <li><a href="https://github.com/syslacklinux/Forsaken-Linux-Lite/blob/main/Handbook%20Forsaken%20Linux%20Lite%204%20(16-bit)">16-Bit ELKS Handbook</a></li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    Maintained by <a href="https://github.com">syslacklinux</a> ·
+    <a href="https://github.com">Project Wiki</a> ·
+    <a href="https://reddit.com">r/ForsakenLinux</a>
+  </footer>
+
+</body>
+</html>
